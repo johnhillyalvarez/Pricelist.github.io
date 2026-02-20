@@ -1,0 +1,124 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f4f4;
+  margin: 0;
+}
+
+
+.hero {
+  background-image: url("images/pngtree-printer-with-several-color-prints-on-it-picture-image_2771318.jpg"); /* put your image file name here */
+  background-size: cover;       /* makes image cover whole area */
+  background-position: center;  /* centers the image */
+  background-repeat: no-repeat; /* prevents repeating */
+  color: pink;
+  padding: 80px;
+  text-align: center;
+}
+
+.hero h1{
+
+  font-size: 2.1rem;
+  text-shadow: 0 0 10px #ff00ff, 0 0 40px #4400ff;
+}
+.hero p{
+  font-size: 1rem;
+ text-shadow: 0 0 10px #000000, 0 0 40px #c411c4;
+}
+
+.pricing {
+  max-width: 600px;
+  margin: 50px auto;
+}
+
+.accordion {
+  background: white;
+  margin-bottom: 17px;
+  border-radius: 45px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0,0,0,.1);
+}
+.accordion:hover {
+  transform: rotateX(3deg) rotateY(-3deg) translateZ(20px) scale(1.02);
+  box-shadow: 0 4px 5px rgba(255, 0, 255, 0.5), 0 0 60px rgba(252, 5, 198, 0.6);
+}
+.accordion input {
+  display: none;
+}
+
+.accordion-label {
+  display: block;
+  padding: 18px;
+  font-size: 1.1rem;
+  background: #222;
+  color: white;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease, background 0.3s;
+  transform-style: preserve-3d;  /* preserves 3D perspective */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5); /* subtle depth */
+}
+
+/* Hover 3D Pop Effect */
+.accordion-label:hover {
+  transform: translateZ(20px) scale(1.05) rotateX(3deg) rotateY(3deg);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.6); /* stronger shadow for pop */
+}
+.accordion-label:hover {
+  color: black;
+  background: pink;
+}
+
+.content {
+  max-height: 0;
+  overflow: hidden;
+  padding: 0 18px;
+  background: #fafafa;
+  transition: max-height .4s ease, padding .4s ease;
+}
+
+
+.accordion input:checked ~ .content {
+  max-height: 500px;
+  padding: 18px;
+}
+
+.contact-us {
+  max-width: 450px;
+  margin: 50px auto;
+  padding: 10px;
+  background: #222;
+  color: white;
+  border-radius: 60px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+  text-align: center;
+}
+
+.contact-us h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #ff00ff; /* Neon Pink */
+  text-shadow: 0 0 10px #ff00ff, 0 0 40px #00ffff;
+}
+
+.contact-us p {
+  margin-bottom: 15px;
+  color: #fafafa;
+}
+
+.contact-info p {
+  margin: 8px 0;
+  font-size: 1rem;
+}
+
+.contact-info a {
+  color: #00ffff;
+  text-decoration: none;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
